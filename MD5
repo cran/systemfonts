@@ -1,7 +1,7 @@
-b2922775b6c03e11ff9576c9ccb0d65d *DESCRIPTION
+648ed4ae965860bed89a9ddc99b183a0 *DESCRIPTION
 23a3718c6a01d1fb6750f38c780d4392 *LICENSE
 81d29530873396451ccb04ddcc9bd174 *NAMESPACE
-c5538c5b4a71d5616244650773206643 *NEWS.md
+1de0e9455c474a0c3739f25c7482bcba *NEWS.md
 330efbb490e376f784fcc759f7b008ad *R/cpp11.R
 136e56e74c6364afa1deead511e6311b *R/dev_strings.R
 4187da07dce583663b6b375602d9632a *R/emoji.R
@@ -16,7 +16,7 @@ c3628ce9032f607c85da246c89652ed6 *R/match_fonts.R
 450a8e74d61467c86628109be3551119 *R/sysdata.rda
 7e0372949007f70646c13aae6a9256e2 *R/system_fonts.R
 4006c34d424b9058b0e445202a5c0574 *R/systemfonts-package.R
-0c9951689238c4562de7cadbe2851fa9 *R/web_fonts.R
+43d42e46b4945c437159162c360ca6fc *R/web_fonts.R
 9aa51d535d2afb76f06c6fc91656c09f *R/zzz.R
 8b4cb6c787c28078d92b4b55898825c7 *README.md
 9a7e4b523c8c1390e22d344c07b9adca *build/vignette.rds
@@ -30,7 +30,7 @@ ac4a94feb59ae1968a53758fa31ba3a3 *inst/doc/c_interface.Rmd
 38eba25b89988ab30d65d928361a0629 *inst/doc/fonts_basics.html
 4290116ded26c85504b6bc043b95a0e9 *inst/doc/systemfonts.R
 09fe4755e688c17db8c2dbf6120ea88b *inst/doc/systemfonts.Rmd
-79f2e036f23352bb424e2d51e3cb9704 *inst/doc/systemfonts.html
+ac7b82473b80c391102204e060906df4 *inst/doc/systemfonts.html
 80363776c5ae11fe7d6a4e4fa4d7d644 *inst/include/systemfonts-ft.h
 e4963be363679769f013fedfa6a77254 *inst/include/systemfonts.h
 a11ff11ac7db5df57660f50d65378bf2 *inst/unfont.ttf
